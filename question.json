@@ -1,0 +1,41 @@
+{
+  "single_choice": {
+    "text": "What is the capital of France?",
+    "type": "single_choice",
+    "options": ["Paris", "London", "Berlin"],
+    "correctAnswer": ["Paris"],
+    "explanation": "Paris is the capital of France.",
+    "difficulty": 2
+  },
+  "multiple_choice": {
+    "text": "Which of the following are programming languages?",
+    "type": "multiple_choice",
+    "options": ["Python", "HTML", "JavaScript", "CSS"],
+    "correctAnswer": ["Python", "JavaScript"],
+    "explanation": "Python and JavaScript are programming languages.",
+    "difficulty": 3
+  },
+  "true_false": {
+    "text": "The sky is blue.",
+    "type": "true_false",
+    "options": [],
+    "correctAnswer": ["True"],
+    "explanation": "On a clear day, the sky appears blue.",
+    "difficulty": 1
+  },
+  "drag_drop": {
+    "text": "Match the leader to their country.",
+    "type": "drag_drop",
+    "options": {
+      "topics": ["France", "United Kingdom", "Germany"],
+      "terms": ["Napoleon Bonaparte", "Winston Churchill", "Otto von Bismarck"]
+    },
+    "correctAnswer": {
+      "Napoleon Bonaparte": "France",
+      "Winston Churchill": "United Kingdom",
+      "Otto von Bismarck": "Germany"
+    },
+    "explanation": "Each leader is matched to their country.",
+    "difficulty": 4
+  }
+}

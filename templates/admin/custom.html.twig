@@ -1,0 +1,18 @@
+{# templates/admin/custom.html.twig #}
+{% block javascripts %}
+    {{ parent() }}
+    <script src="https://cdn.jsdelivr.net/npm/@yaireo/tagify"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('[data-widget="tag-input"]').forEach(input => {
+                new Tagify(input, {
+                    whitelist: [],
+                    enforceWhitelist: false,
+                    dropdown: {
+                        enabled: 0
+                    }
+                });
+            });
+        });
+    </script>
+{% endblock %}
